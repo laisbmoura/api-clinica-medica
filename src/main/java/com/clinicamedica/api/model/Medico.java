@@ -19,7 +19,7 @@ public class Medico {
     private String crm;
     private String telefone;
 
-    // A MÁGICA DA CHAVE ESTRANGEIRA COMEÇA AQUI:
+    //  CHAVE ESTRANGEIRA
     @ManyToOne
     @JoinColumn(name = "especialidade_id")
     private Especialidade especialidade;

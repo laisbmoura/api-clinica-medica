@@ -27,7 +27,7 @@ public class ConsultaController {
         // Pega as consultas pesadas e entrelaçadas do banco
         List<Consulta> consultas = repository.findAll();
 
-        // Converte cada uma para o nosso "ticket" limpo e devolve a lista
+        // Converte cada uma para o "ticket" limpo e devolve a lista
         return consultas.stream()
                 .map(consulta -> new ConsultaDTO(consulta))
                 .toList();

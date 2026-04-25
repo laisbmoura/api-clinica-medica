@@ -44,7 +44,7 @@ public class PacienteController {
         pacienteAntigo.setCpf(pacienteAtualizado.getCpf());
         pacienteAntigo.setTelefone(pacienteAtualizado.getTelefone());
 
-        // Salvamos por cima
+
 
         return repository.save(pacienteAntigo);
     }
